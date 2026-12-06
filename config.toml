@@ -1,0 +1,17 @@
+[obs]
+url = 'ws://127.0.0.1:4455'
+[scenes]
+I = '(Desktop) RS Intro'
+G = '(Desktop) RS Game'
+B = '(Desktop) RS BRB'
+O = '(Desktop) RS Outro'
+[microphone]
+name = 'Mic/Aux'
+persistent = true
+[camera]
+source = 'Camera'
+persistent = true
+[osd]
+enabled = true
+binary = '~/.local/bin/obsosd'
+args = [-1, 10, 0.85]

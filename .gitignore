@@ -1,0 +1,4 @@
+utils/obsosd/obsosd
+utils/obsctl/obsctl
+/tags*
+__pycache__/
